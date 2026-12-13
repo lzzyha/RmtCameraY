@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct RCamApp: App {
+struct RmtCameraYApp: App {
     var body: some Scene {
         WindowGroup {
             RootView()

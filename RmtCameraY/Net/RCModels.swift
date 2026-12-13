@@ -130,7 +130,7 @@ struct PairPayload {
     let ssid: String?
     let passphrase: String?
 
-    /// `rcam://pair?h=192.168.43.1&p=8765&c=123456&n=Pixel&s=RCam-A&k=secret`
+    /// `rcam://pair?h=192.168.43.1&p=8765&c=123456&n=Pixel&s=RmtCameraX&k=secret`
     static func parse(_ raw: String) -> PairPayload? {
         let trimmed = raw.trimmingCharacters(in: .whitespacesAndNewlines)
         guard let components = URLComponents(string: trimmed),

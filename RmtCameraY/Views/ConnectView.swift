@@ -25,7 +25,7 @@ struct ConnectView: View {
                 .padding(20)
             }
             .background(Color(.systemGroupedBackground))
-            .navigationTitle("RCam B")
+            .navigationTitle("RmtCameraY")
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {

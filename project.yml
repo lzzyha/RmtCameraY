@@ -1,4 +1,4 @@
-name: RCamB
+name: RmtCameraY
 options:
   bundleIdPrefix: com.lzzyha
   createIntermediateGroups: true
@@ -12,24 +12,24 @@ settings:
     CODE_SIGN_STYLE: Automatic
     DEVELOPMENT_TEAM: ""
     GENERATE_INFOPLIST_FILE: NO
-    INFOPLIST_FILE: RCamB/Info.plist
-    PRODUCT_BUNDLE_IDENTIFIER: com.lzzyha.rcamb
+    INFOPLIST_FILE: RmtCameraY/Info.plist
+    PRODUCT_BUNDLE_IDENTIFIER: com.lzzyha.rmtcameray
     MARKETING_VERSION: "1.0.0"
     CURRENT_PROJECT_VERSION: "1"
     TARGETED_DEVICE_FAMILY: "1"
     ENABLE_USER_SCRIPT_SANDBOXING: NO
 
 targets:
-  RCamB:
+  RmtCameraY:
     type: application
     platform: iOS
     sources:
-      - path: RCamB
+      - path: RmtCameraY
         excludes:
           - "Info.plist"
-          - "RCamB.entitlements"
+          - "RmtCameraY.entitlements"
     entitlements:
-      path: RCamB/RCamB.entitlements
+      path: RmtCameraY/RmtCameraY.entitlements
       properties:
         com.apple.developer.networking.HotspotConfiguration: true
     settings:
@@ -39,9 +39,9 @@ targets:
     dependencies: []
 
 schemes:
-  RCamB:
+  RmtCameraY:
     build:
       targets:
-        RCamB: all
+        RmtCameraY: all
     run:
       config: Debug

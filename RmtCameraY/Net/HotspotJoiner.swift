@@ -4,7 +4,7 @@ import NetworkExtension
 /// Joins the camera's softap directly from inside the app.
 ///
 /// Requires the `Hotspot Configuration` capability (entitlement is already declared
-/// in RCamB.entitlements). If the profile used for signing does not include it the
+/// in RmtCameraY.entitlements). If the profile used for signing does not include it the
 /// call fails and the UI falls back to manual instructions.
 enum HotspotJoiner {
 

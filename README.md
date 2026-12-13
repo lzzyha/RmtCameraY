@@ -1,6 +1,6 @@
-# RCam-B · iOS 遥控端
+# RmtCameraY · iOS 遥控端
 
-配合 [RCam-A](../)（Android 相机端）使用的 iPhone 遥控器：发现并配对相机、实时预览、拍照、录像、浏览相册、下载到系统相册。
+配合 [RmtCameraX](../)（Android 相机端）使用的 iPhone 遥控器：发现并配对相机、实时预览、拍照、录像、浏览相册、下载到系统相册。
 
 ## 功能
 
@@ -22,15 +22,15 @@
 仓库里不放 `.xcodeproj`（避免二进制冲突），用 `project.yml` 生成：
 
 ```bash
-cd B-iOS
+cd RmtCameraY
 xcodegen generate
-open RCamB.xcodeproj
+open RmtCameraY.xcodeproj
 ```
 
 然后在 Xcode 里：
 
-1. 选中 `RCamB` target → Signing & Capabilities，选择自己的 Team，改一个唯一 Bundle Identifier。
-2. 确认 Capability 里带 **Hotspot Configuration**（`RCamB.entitlements` 已声明，免费账号可能无法启用；不能启用时 App 会退化为提示用户手动连 Wi-Fi，功能不受影响）。
+1. 选中 `RmtCameraY` target → Signing & Capabilities，选择自己的 Team，改一个唯一 Bundle Identifier（默认 `com.lzzyha.rmtcameray`）。
+2. 确认 Capability 里带 **Hotspot Configuration**（`RmtCameraY.entitlements` 已声明，免费账号可能无法启用；不能启用时 App 会退化为提示用户手动连 Wi-Fi，功能不受影响）。
 3. 真机运行（模拟器无法扫码、也连不上相机热点）。
 
 ## 使用
@@ -43,12 +43,12 @@ open RCamB.xcodeproj
 ## 目录
 
 ```
-RCamB/
+RmtCameraY/
 ├── App/           # 入口与 Tab
 ├── Net/           # 协议模型、HTTP 客户端、MJPEG 解析、Bonjour、热点加入
 ├── Store/         # 会话状态、Keychain/设备持久化、下载器、相册写入
 └── Views/         # 连接页、取景页、相册、详情、设置、扫码
-docs/PROTOCOL.md   # 与 A 端共享的协议
+docs/PROTOCOL.md   # 与 X 端共享的协议
 ```
 
 ## 关于验证（请先读）
@@ -56,7 +56,7 @@ docs/PROTOCOL.md   # 与 A 端共享的协议
 这份 iOS 工程是在 Windows 上编写的，**没有在 Xcode 中编译过**——当前环境没有 macOS。为保证质量做了两件事：
 
 1. 用 tree-sitter 的 Swift 语法解析器逐个文件检查，18 个源文件全部通过（无语法错误）。
-2. 网络协议按 `docs/PROTOCOL.md` 对齐，A 端的同一套接口已在本机用 JVM 测试 + 模拟器实际跑通。
+2. 网络协议按 `docs/PROTOCOL.md` 对齐；同一套接口在 X 端用 JVM 单元测试（真实 socket）覆盖了全部端点。
 
 因此首次在 Mac 上打开时仍可能出现类型/接口层面的编译错误（例如 SwiftUI API 可用性、签名配置），按 Xcode 提示修即可；交互逻辑与协议层是完整实现的。
 

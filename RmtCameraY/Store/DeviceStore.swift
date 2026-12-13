@@ -3,7 +3,7 @@ import Security
 
 enum KeychainStore {
 
-    private static let service = "com.lzzyha.rcamb"
+    private static let service = "com.lzzyha.rmtcameray"
 
     static func set(_ value: String, account: String) {
         guard let data = value.data(using: .utf8) else { return }

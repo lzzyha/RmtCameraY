@@ -61,7 +61,7 @@ struct SettingsView: View {
                 }
 
                 Section {
-                    Text("RCam 协议 v1 · 相机端 RCam-A · 遥控端 RCam-B")
+                    Text("RCam 协议 v1 · 相机端 RmtCameraX · 遥控端 RmtCameraY")
                         .font(.caption2)
                         .foregroundStyle(.secondary)
                 }
