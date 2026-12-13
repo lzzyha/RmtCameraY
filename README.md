@@ -4,6 +4,8 @@
 
 配合 [RmtCameraX](../)（Android 相机端）使用的 iPhone 遥控器：发现并配对相机、实时预览、拍照、录像、浏览相册、下载到系统相册。
 
+> English: [README.en.md](README.en.md) · 需求与设计：[需求说明](../RmtCameraX/docs/需求说明.md) / [设计说明](../RmtCameraX/docs/设计说明.md)
+
 ## 功能
 
 - **发现**：Bonjour（`_rcam._tcp`）自动发现 + 手动输入 IP + 扫描相机屏幕二维码；二维码里带热点名称密码时，会尝试用 `NEHotspotConfiguration` 自动入网。
