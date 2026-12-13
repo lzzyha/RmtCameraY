@@ -1,5 +1,7 @@
 # RmtCameraY · iOS 遥控端
 
+![iOS build](https://github.com/lzzyha/RmtCameraY/actions/workflows/ios.yml/badge.svg)
+
 配合 [RmtCameraX](../)（Android 相机端）使用的 iPhone 遥控器：发现并配对相机、实时预览、拍照、录像、浏览相册、下载到系统相册。
 
 ## 功能
@@ -51,14 +53,15 @@ RmtCameraY/
 docs/PROTOCOL.md   # 与 X 端共享的协议
 ```
 
-## 关于验证（请先读）
+## 关于验证
 
-这份 iOS 工程是在 Windows 上编写的，**没有在 Xcode 中编译过**——当前环境没有 macOS。为保证质量做了两件事：
+工程在 Windows 上编写，靠 GitHub Actions 的 macOS 机器（`macos-15`，Xcode 16.4）做真实编译：
 
-1. 用 tree-sitter 的 Swift 语法解析器逐个文件检查，18 个源文件全部通过（无语法错误）。
-2. 网络协议按 `docs/PROTOCOL.md` 对齐；同一套接口在 X 端用 JVM 单元测试（真实 socket）覆盖了全部端点。
+- `xcodegen generate` + `xcodebuild -destination 'generic/platform=iOS Simulator'`：**BUILD SUCCEEDED，0 error**，只有一条 `appintentsmetadataprocessor` 的无害提示。
+- 状态见仓库上方的 iOS build 徽章，workflow 在 `.github/workflows/ios.yml`。
+- 协议按 `docs/PROTOCOL.md` 对齐；同一套接口在 X 端用 JVM 单元测试（真实 socket）覆盖了全部端点。
 
-因此首次在 Mac 上打开时仍可能出现类型/接口层面的编译错误（例如 SwiftUI API 可用性、签名配置），按 Xcode 提示修即可；交互逻辑与协议层是完整实现的。
+**还没做的**：装到真机/模拟器里跑起来。CI 只编模拟器目标（未签名），所以扫码、连热点、相机取景这些仍需在真机验证；签名与 Team 也要在 Xcode 里配一次。
 
 ## 已知限制
 
