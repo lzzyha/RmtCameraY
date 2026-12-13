@@ -2,9 +2,9 @@
 
 ![iOS build](https://github.com/lzzyha/RmtCameraY/actions/workflows/ios.yml/badge.svg)
 
-配合 [RmtCameraX](../)（Android 相机端）使用的 iPhone 遥控器：发现并配对相机、实时预览、拍照、录像、浏览相册、下载到系统相册。
+配合 [CLKCamera](https://github.com/lzzyha/CLKCamera)（Android 相机端）使用的 iPhone 遥控器：发现并配对相机、实时预览、拍照、录像、浏览相册、下载到系统相册。
 
-> English: [README.en.md](README.en.md) · 需求与设计：[需求说明](../RmtCameraX/docs/需求说明.md) / [设计说明](../RmtCameraX/docs/设计说明.md)
+> English: [README.en.md](README.en.md) · 需求与设计：[需求说明](https://github.com/lzzyha/CLKCamera/blob/main/docs/需求说明.md) / [设计说明](https://github.com/lzzyha/CLKCamera/blob/main/docs/设计说明.md)
 
 ## 功能
 

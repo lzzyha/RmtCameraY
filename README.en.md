@@ -2,9 +2,9 @@
 
 ![iOS build](https://github.com/lzzyha/RmtCameraY/actions/workflows/ios.yml/badge.svg)
 
-The iPhone remote for [RmtCameraX](https://github.com/lzzyha/RmtCameraX) (Android camera node): discover and pair a camera, preview live, shoot, record, browse the album and save to Photos.
+The iPhone remote for [CLKCamera](https://github.com/lzzyha/CLKCamera) (Android camera node): discover and pair a camera, preview live, shoot, record, browse the album and save to Photos.
 
-> 中文：[README.md](README.md) · Requirements and design: [REQUIREMENTS](https://github.com/lzzyha/RmtCameraX/blob/main/docs/REQUIREMENTS.en.md) / [DESIGN](https://github.com/lzzyha/RmtCameraX/blob/main/docs/DESIGN.en.md)
+> 中文：[README.md](README.md) · Requirements and design: [REQUIREMENTS](https://github.com/lzzyha/CLKCamera/blob/main/docs/REQUIREMENTS.en.md) / [DESIGN](https://github.com/lzzyha/CLKCamera/blob/main/docs/DESIGN.en.md)
 
 ## Features
 
